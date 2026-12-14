@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#171713">
+  <title>Central de Cotações | GERMAX</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+  <script defer src="../assets/js/script.js"></script>
+</head>
+<body class="quotation-page">
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="index.html"><span class="brand-mark"><img src="../assets/images/logo-germax.png" alt="Logo GERMAX"></span><span class="brand-copy"><b>GERMAX</b><small>ADMINISTRADORA DE SEGUROS</small></span></a>
+    <button class="toggle" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button>
+    <nav>
+      <a href="index.html">Início</a><a href="sobre.html">Sobre</a>
+      <div class="drop"><a href="seguros.html">Seguros ▾</a><div class="dropmenu"><a href="automovel.html">Automóvel</a><a href="motocicleta.html">Motocicleta</a><a href="vida.html">Vida</a><a href="residencial.html">Residencial</a><a href="empresarial.html">Empresarial</a><a href="saude.html">Saúde</a><a href="rural.html">Rural</a><a href="outros.html">Outros</a></div></div>
+      <a href="contato.html">Contato</a><a class="navbtn" href="cotacao.html" aria-current="page">Fazer cotação ↗</a><a href="conta.html">Minha conta</a><a href="login.html">Funcionários</a>
+    </nav>
+    <div class="header-mascot" aria-hidden="true"><img src="../assets/images/mascote-germax.png" alt=""></div>
+  </div>
+</header>
+<main>
+  <section class="page-hero distinct-hero">
+    <div class="wrap"><label>CENTRAL DE COTAÇÕES · GERMAX</label><h1>Vamos encontrar a proteção certa para você.</h1><p>Conte um pouco sobre o que deseja proteger. Nossa equipe receberá sua solicitação e entrará em contato para orientar os próximos passos.</p></div>
+  </section>
+  <section class="section wrap quote-page-section">
+    <div class="quote-page-layout">
+      <aside class="quote-side">
+        <div class="quote-side-mark">G<span>✦</span></div>
+        <label>ATENDIMENTO GERMAX</label>
+        <h2>Uma escolha segura começa com uma boa conversa.</h2>
+        <p>Conte o que você precisa proteger. Vamos analisar sua solicitação com atenção e orientar você em cada etapa.</p>
+        <div class="quote-benefits">
+          <div><span>01</span><p><b>Você conta</b><small>Preencha seus dados e escolha a proteção desejada.</small></p></div>
+          <div><span>02</span><p><b>Nossa equipe analisa</b><small>Avaliamos as informações para entender sua necessidade.</small></p></div>
+          <div><span>03</span><p><b>Entramos em contato</b><small>Retornamos pelo canal e horário que você preferir.</small></p></div>
+        </div>
+        <div class="quote-side-foot"><span>✧</span> Cuidado em cada detalhe. Confiança em cada escolha.</div>
+      </aside>
+      <div class="quote-form-area">
+        <div class="signature-heading quote-form-heading">
+          <label>SUA PROTEÇÃO, DO SEU JEITO</label>
+          <h2>Solicite sua cotação.</h2>
+          <p>É simples, rápido e sem compromisso. Os campos com * são obrigatórios.</p>
+        </div>
+        <form id="requestForm" class="form-card quote-form-card">
+          <div class="quote-form-section-title"><span>1</span><div><h3>Seus dados</h3><p>Como podemos entrar em contato?</p></div></div>
+          <div class="quote-contact-grid">
+            <div><label for="quoteName">Nome completo *</label><input id="quoteName" name="name" autocomplete="name" required maxlength="120" placeholder="Seu nome completo"></div>
+            <div><label for="quoteEmail">E-mail *</label><input id="quoteEmail" name="email" type="email" autocomplete="email" required maxlength="160" placeholder="voce@exemplo.com"></div>
+            <div><label for="quotePhone">Telefone / WhatsApp *</label><input id="quotePhone" name="phone" type="tel" autocomplete="tel" required maxlength="40" placeholder="(00) 00000-0000"></div>
+            <div><label for="city">Cidade / UF *</label><input id="city" name="city" required maxlength="120" placeholder="Ex.: Confresa / MT"></div>
+          </div>
+          <div class="quote-form-divider"></div>
+          <div class="quote-form-section-title"><span>2</span><div><h3>O que deseja proteger?</h3><p>Escolha a modalidade para personalizarmos sua solicitação.</p></div></div>
+          <div class="quote-contact-grid">
+            <div class="quote-full"><label for="type">Qual seguro deseja cotar? *</label><select id="type" name="type" required><option value="">Selecione uma modalidade</option><option>Seguro Automóvel</option><option>Seguro Motocicleta</option><option>Seguro de Vida</option><option>Seguro Residencial</option><option>Seguro Empresarial</option><option>Seguro Saúde</option><option>Plano Odontológico</option><option>Seguro Rural</option><option>Seguro Viagem</option><option>Seguro Equipamentos</option><option>Responsabilidade Civil</option><option>Seguro Fiança Locatícia</option><option>Outros Seguros</option><option>Outro assunto</option></select></div>
+          </div>
+          <div id="quoteDetails" class="form-grid quote-dynamic-grid" aria-live="polite"></div>
+          <div class="quote-form-divider"></div>
+          <div class="quote-form-section-title"><span>3</span><div><h3>Como prefere falar com a gente?</h3><p>Escolha o melhor canal e horário para o retorno.</p></div></div>
+          <div class="quote-contact-grid">
+            <div><label for="channel">Canal de atendimento *</label><select id="channel" name="channel" required><option value="">Selecione</option><option>WhatsApp</option><option>Ligação telefônica</option><option>E-mail</option></select></div>
+            <div><label for="time">Melhor horário *</label><select id="time" name="time" required><option value="">Selecione</option><option>Manhã</option><option>Horário de almoço</option><option>Tarde</option><option>Qualquer horário comercial</option></select></div>
+            <div class="quote-full"><label for="message">Observações adicionais <span>(opcional)</span></label><textarea id="message" name="message" rows="4" maxlength="3000" placeholder="Se quiser, conte mais detalhes sobre o que precisa."></textarea></div>
+          </div>
+          <div class="quote-submit-area">
+            <p class="form-note">Seus dados serão utilizados somente para responder a esta solicitação. Não envie senhas, dados de cartão ou informações bancárias.</p>
+            <button class="btn quote-submit" type="submit">Enviar solicitação <span>↗</span></button>
+            <p class="form-feedback" role="status" aria-live="polite"></p>
+            <p class="form-note quote-account-note">Precisa acessar sua conta? <a href="conta.html">Entre por aqui</a>. O site exige login para enviar uma solicitação.</p>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="wrap foot"><a class="brand" href="index.html"><span class="brand-mark"><img src="../assets/images/logo-germax.png" alt="Logo GERMAX"></span><span class="brand-copy"><b>GERMAX</b><small>ADMINISTRADORA DE SEGUROS</small></span></a><div><b>FALE COM A GERMAX</b><br><a href="https://wa.me/5566984261760" target="_blank" rel="noopener">(66) 98426-1760</a><br><a href="mailto:germaxcorretora@outlook.com">germaxcorretora@outlook.com</a></div><div class="footer-hours"><b>HORÁRIO DE FUNCIONAMENTO</b><p>Atendimento de segunda a sexta</p><p>Das 8h30 às 17h30</p></div></div><div class="wrap legal">© <span class="year"></span> GERMAX · Responsável técnico: Gercimar Alves da Cruz.</div></footer>
+</body>
+</html>
